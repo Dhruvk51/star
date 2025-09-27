@@ -1,0 +1,182 @@
+/*CSS File*/
+
+/*Header Section CSS Start*/
+
+html 
+{
+	scroll-behavior:smooth;
+}
+#home 
+{
+	height:70px;
+	display: flex;
+	justify-content: space-between;
+	padding:0px 20px;
+	align-items: center;
+}
+
+#home img 
+{
+	height:50px;
+} 
+
+header
+{
+	background:;
+}
+
+header ul 
+{
+	margin:0px;
+	padding:0px;
+}
+header li 
+{
+	display:inline-block;
+	line-height:50px;
+}
+
+header li img 
+{
+	height:50px;
+	width:50px;
+}
+header a 
+{
+	color:black;
+	font-size:21px;
+	text-decoration:none;
+	font-family:century gothic;
+	position:relative;
+	top:5px;
+	padding:15px;
+}
+
+.one 
+{
+	position:relative;
+	top:8px;
+}
+
+/*Banner Section CSS Start*/
+.banner-section
+{
+	background:url('../image/1.jpg');
+	height:660px;
+	background-size:cover;
+}
+/*About Section Start*/
+
+h1
+{
+	font-family:calibri;
+	text-align:center;
+}
+
+.about p 
+{
+	font-size:30px;
+	text-align:justify;
+	line-height:60px;
+	font-family:Gabriola;
+}
+
+/* Menu Section CSS Start */
+
+.menu div
+{
+		text-align:center;
+		width:25%;
+		display:inline-block;
+		margin:5px;
+		padding:50px;	
+
+}
+.menu img
+{
+	height:52%;
+	width:100%;
+}
+
+.menu p
+{
+		font-family:calibri;
+		text-align:;
+		font-size:18px;
+}
+
+.menu img:hover
+{
+	opacity:0.4;
+	cursor:crosshair;
+	transform:scale(1.2,1.2);
+	transition:ease-in-out 2s;
+}
+
+/*Footer Section Start*/
+
+.footer-section
+{
+		background:seagreen;
+		color:white;
+				
+}
+.footer-section p
+{
+    font-size:30px;	
+	font-family:Gabriola;
+	color:black;
+}
+.footer-section div
+{
+	width:20%;
+	display:inline-block;
+}
+.footer-section h1,h2, h3
+{
+	font-family:calibri;
+}	
+
+#foot
+{
+	padding-left:20px;
+}
+
+
+
+.social ul li
+{
+	display:inline-block;
+	padding:8px;
+	text-align:center;
+}
+
+.plateform ul li 
+{
+    padding:5px;
+	font-size:20px;
+}
+.support ul li 
+{
+    padding:5px;
+	font-size:20px;
+}
+
+.Order ul li  
+{
+	padding:5px;
+	font-size:20px;
+}
+
+.footer-section ul li a
+{
+	font-size:25px;
+	color:white;
+}
+
+
+
+
+
+
+
